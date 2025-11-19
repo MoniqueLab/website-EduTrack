@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Information – CampusHub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Momo+Trust+Display&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+ <div class="header-wrapper">
+    <header class="header">
+        <div class="logo">EduTrack</div>
+
+        <!-- Hamburger Icon (only visible on mobile) -->
+        <button class="hamburger" id="hamburgerBtn" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <!-- Navigation -->
+        <nav class="nav" id="navMenu">
+            <a href="main.html" class="nav-link">Home</a>
+            <a href="resources.html" class="nav-link">Resources</a>
+            <a href="downloads.html" class="nav-link">Downloads</a>
+            <a href="uploads.html" class="nav-link">Uploads</a>
+            <a href="personalInfo.html" class="nav-link">Personal Information</a>
+            <a href="contact.html" class="nav-link">Contact Us</a>
+            <a href="#" class="nav-link" id="logout">Log Out</a>
+        </nav>
+    </header>
+</div>
+
+<div class="container page-wrapper">
+    <h1 class="page-title">Personal Information</h1>
+
+    <section class="card">
+        <form id="personalInfoForm" class="auth-form">
+            <div class="form-group">
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" readonly>
+            </div>
+
+            <div class="form-group">
+                <label for="studentId">Student ID</label>
+                <input type="text" id="studentId" readonly>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" readonly>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="+27 82 123 4567">
+            </div>
+
+            <div class="form-group">
+                <label for="program">Program of Study</label>
+                <input type="text" id="program">
+            </div>
+
+            <div class="form-group">
+                <label for="year">Year of Study</label>
+                <select id="year">
+                    <option>1st Year</option>
+                    <option>2nd Year</option>
+                    <option>3rd Year</option>
+                    <option>4th Year</option>
+                </select>
+            </div>
+
+            <!-- Buttons -->
+            <div style="display:flex; gap:15px; margin-top:20px;">
+                <button type="button" id="editBtn" class="auth-btn" style="background:#778da9;">
+                    Edit Details
+                </button>
+                <button type="button" id="saveBtn" class="auth-btn" style="background:#778da9; display:none;">
+                    Save Changes
+                </button>
+                <button type="button" id="cancelBtn" class="auth-btn" style="background:#95a5a6; display:none;">
+                    Cancel
+                </button>
+            </div>
+
+            <p id="saveStatus" style="margin-top:15px; font-weight:600;"></p>
+        </form>
+    </section>
+</div>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+        <div class="container footer-content">
+            <div class="footer-left">
+                <div class="logo-footer">EduTrack</div>
+                <p>Empowering students. One resource at a time.</p>
+            </div>
+            <div class="footer-right">
+                <p>© 2025 CampusHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Momo+Trust+Display&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HEADER -->
+   <div class="header-wrapper">
+    <header class="header">
+        <div class="logo">EduTrack</div>
+
+        <!-- Hamburger Icon (only visible on mobile) -->
+        <button class="hamburger" id="hamburgerBtn" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <!-- Navigation -->
+        <nav class="nav" id="navMenu">
+            <a href="main.html" class="nav-link">Home</a>
+            <a href="resources.html" class="nav-link">Resources</a>
+            <a href="downloads.html" class="nav-link">Downloads</a>
+            <a href="uploads.html" class="nav-link">Uploads</a>
+            <a href="personalInfo.html" class="nav-link">Personal Information</a>
+            <a href="contact.html" class="nav-link">Contact Us</a>
+            <a href="#" class="nav-link" id="logout">Log Out</a>
+        </nav>
+    </header>
+</div>
+
+    <div class="container">
+        <!-- WELCOME MESSAGE + DATE -->
+        <section class="card welcome">
+    <div class="welcome-content">
+        <div class="welcome-text">
+            <h2>Welcome back, <span id="userName" style="color:#778da9; font-weight:600;">Guest</span>!</h2>
+            <p style="margin-top:8px; color:#415a77; font-size:0.95rem;">
+                Today is <span id="currentDate"></span>
+            </p>
+            <p id="attendanceStatus" style="margin-top:12px; font-weight:600; color:#415a77;"></p>
+        </div>
+        <div class="welcome-logo">
+            <img src="logo.png" alt="Campus Logo" height="160">
+        </div>
+    </div>
+</section>
+
+        <!-- NOTICE BOARD -->
+        <section class="card notice-board">
+            <h2>Notice Board</h2>
+            <ul id="noticeList">
+                <li>Timetable Update <a href="files/timetable-2025.pdf" download>view PDF</a></li>
+                <li>Math Quiz – 15 Nov (Submission deadline)</li>
+                <li>Holiday: 20–22 Nov – Campus Closed</li>
+                <li>New resources added weekly!</li>
+            </ul>
+        </section>
+
+        <!-- UPCOMING ASSESSMENTS – NOW DYNAMIC -->
+        <section class="card upcoming">
+            <h2>Upcoming Assessments</h2>
+            <div id="assessmentsTable">
+                <table class="assess-table">
+                    <thead>
+                        <tr>
+                            <th>Subject</th>
+                            <th>Type</th>
+                            <th>Due Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="assessmentsBody">
+                        <!-- Filled by JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+            <p id="noAssessments" style="text-align:center; color:#666; padding:1rem; display:none;">
+                No upcoming assessments. Enjoy your break! 🎉
+            </p>
+        </section>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div class="footer-left">
+                <div class="logo-footer">EduTrack</div>
+                <p>Empowering students. One resource at a time.</p>
+            </div>
+            <div class="footer-right">
+                <p>© 2025 CampusHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Only ONE script – everything works from here -->
+    <script src="script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Upload Assessment – CampusHub</title>
+	<link rel="stylesheet" href="style.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Momo+Trust+Display&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	 <div class="header-wrapper">
+    <header class="header">
+        <div class="logo">EduTrack</div>
+
+        <!-- Hamburger Icon (only visible on mobile) -->
+        <button class="hamburger" id="hamburgerBtn" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <!-- Navigation -->
+        <nav class="nav" id="navMenu">
+            <a href="main.html" class="nav-link">Home</a>
+            <a href="resources.html" class="nav-link">Resources</a>
+            <a href="downloads.html" class="nav-link">Downloads</a>
+            <a href="uploads.html" class="nav-link">Uploads</a>
+            <a href="personalInfo.html" class="nav-link">Personal Information</a>
+            <a href="contact.html" class="nav-link">Contact Us</a>
+            <a href="#" class="nav-link" id="logout">Log Out</a>
+        </nav>
+    </header>
+</div>
+	
+	<div class="page-wrapper">
+		<div class="container">
+		<h1 class="page-title">Upload Assessment</h1>
+	
+		<div class="card upload-form">
+			<form id="assessmentUpload" enctype="multipart/form-data">
+			<div class="form-group">
+				<label for="assess-title">Assessment Title</label>
+				<input type="text" id="assess-title" name="title" placeholder="e.g. Math Quiz – Term 1" required>
+			</div>
+	
+			<div class="form-group">
+				<label for="assess-subject">Subject</label>
+				<select id="assess-subject" name="subject" required>
+				<option value="">Select Subject</option>
+				<option>Mathematics</option>
+				<option>Physics</option>
+				<option>English</option>
+				</select>
+			</div>
+	
+			<div class="form-group">
+				<label for="assess-file">Upload File (PDF only)</label>
+				<input type="file" id="assess-file" name="file" accept=".pdf" required>
+			</div>
+	
+			<button type="submit" class="btn upload-btn">Upload Assessment</button>
+			</form>
+	
+			<div class="upload-status" id="uploadStatus"></div>
+		</div>
+		</div>
+	</div>
+	
+	<footer class="site-footer">
+        <div class="container footer-content">
+            <div class="footer-left">
+                <div class="logo-footer">EduTrack</div>
+                <p>Empowering students. One resource at a time.</p>
+            </div>
+            <div class="footer-right">
+                <p>© 2025 CampusHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+	    <!-- Shared JS -->
+    <script src="script.js"></script>
+</body>
+</html>

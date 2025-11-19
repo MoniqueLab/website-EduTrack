@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us – CampusHub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Momo+Trust+Display&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+ <div class="header-wrapper">
+    <header class="header">
+        <div class="logo">EduTrack</div>
+
+        <!-- Hamburger Icon (only visible on mobile) -->
+        <button class="hamburger" id="hamburgerBtn" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <!-- Navigation -->
+        <nav class="nav" id="navMenu">
+            <a href="main.html" class="nav-link">Home</a>
+            <a href="resources.html" class="nav-link">Resources</a>
+            <a href="downloads.html" class="nav-link">Downloads</a>
+            <a href="uploads.html" class="nav-link">Uploads</a>
+            <a href="personalInfo.html" class="nav-link">Personal Information</a>
+            <a href="contact.html" class="nav-link">Contact Us</a>
+            <a href="#" class="nav-link" id="logout">Log Out</a>
+        </nav>
+    </header>
+</div>
+
+<div class="container page-wrapper">
+
+    <h1 class="page-title">Contact Us</h1>
+
+    <section class="card">
+        <form class="auth-form" onsubmit="event.preventDefault(); alert('Message sent! (demo)');">
+            <div class="form-group">
+                <label for="cName">Your Name</label>
+                <input type="text" id="cName" placeholder="John Doe" required>
+            </div>
+
+            <div class="form-group">
+                <label for="cEmail">Your Email</label>
+                <input type="email" id="cEmail" placeholder="john.doe@campus.edu" required>
+            </div>
+
+            <div class="form-group">
+                <label for="cSubject">Subject</label>
+                <input type="text" id="cSubject" placeholder="Enquiry about timetable" required>
+            </div>
+
+            <div class="form-group">
+                <label for="cMessage">Message</label>
+                <textarea id="cMessage" rows="5" placeholder="Write your message here…" required></textarea>
+            </div>
+
+            <button type="submit" class="auth-btn">Send Message</button>
+        </form>
+    </section>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+        <div class="container footer-content">
+            <div class="footer-left">
+                <div class="logo-footer">EduTrack</div>
+                <p>Empowering students. One resource at a time.</p>
+            </div>
+            <div class="footer-right">
+                <p>© 2025 CampusHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shared JS -->
+    <script src="script.js"></script>
+
+</body>
+</html>
